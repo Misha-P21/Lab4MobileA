@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Лабораторная работа №4</string>
+
+    <string name="category_onsen">Сауны и спа</string>
+    <string name="category_restaurants">Рестораны</string>
+    <string name="category_temples">Церкви и храмы</string>
+    <string name="category_parks">Парки</string>
+
+    <string name="place1_name">ESPAR Рига</string>
+    <string name="place1_description">Крупнейший спа-центр в Северной Европе с бассейнами, саунами и джакузи на крыше.</string>
+
+    <string name="place2_name">Сауна Krodziņš</string>
+    <string name="place2_description">Традиционная латышская сауна с берёзовыми вениками и контрастным бассейном в центре города.</string>
+
+    <string name="place3_name">Wellton Spa and SPA</string>
+    <string name="place3_description">Роскошный спа-отель с финской и турецкой парной прямо в Старом городе.</string>
+
+    <string name="place4_name">Ресторан Vinarium</string>
+    <string name="place4_description">Легендарный ресторан латышской кухни в историческом здании. Обязательно попробуйте серый горох.</string>
+
+    <string name="place5_name">Lido Atpūtas centrs</string>
+    <string name="place5_description">Сеть ресторанов самообслуживания с домашней латышской едой и пивом.</string>
+
+    <string name="place6_name">Folkklubs Ala Pagrabs</string>
+    <string name="place6_description">Подвальный паб с живой народной музыкой, местными закусками и большим выбором пива.</string>
+
+    <string name="place7_name">Рижский Домский собор</string>
+    <string name="place7_description">Главный средневековый собор города с знаменитым органом XIX века.</string>
+
+    <string name="place8_name">Церковь Святого Петра</string>
+    <string name="place8_description">Старейшая церковь Риги со смотровой площадкой на вершине шпиля.</string>
+
+    <string name="place9_name">Рижская синагога</string>
+    <string name="place9_description">Действующая синагога в стиле модерн, важный центр еврейской общины.</string>
+
+    <string name="place10_name">Верманский парк</string>
+    <string name="place10_description">Старейший публичный парк Риги с фонтаном, розарием и детскими площадками.</string>
+
+    <string name="place11_name">Межапаркс</string>
+    <string name="place11_description">Огромный лесопарк на окраине города с лыжными трассами и маршрутами для бега.</string>
+
+    <string name="place12_name">Сад Бастионной горки</string>
+    <string name="place12_description">Живописный парк вдоль городского канала с утками, мостиками и цветами.</string>
+
+    <string name="categories">Категории</string>
+    <string name="about_app">О приложении</string>
+    <string name="settings">Настройки</string>
+    <string name="menu">Меню</string>
+    <string name="places">Список мест</string>
+    <string name="about_place">Детали места</string>
+    <string name="about_app_info">Приложение-гид по городу Рига, Латвия. Сауны и спа, рестораны, церкви и храмы, парки.</string>
+</resources>
