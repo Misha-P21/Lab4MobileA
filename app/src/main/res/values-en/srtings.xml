@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Lab4Mobile</string>
+
+    <string name="category_onsen">Saunas and Spas</string>
+    <string name="category_restaurants">Restaurants</string>
+    <string name="category_temples">Churches and Temples</string>
+    <string name="category_parks">Parks</string>
+
+    <string name="place1_name">ESPAR Riga</string>
+    <string name="place1_description">The largest spa center in Northern Europe with pools, saunas, and a rooftop jacuzzi.</string>
+
+    <string name="place2_name">Krodziņš Sauna</string>
+    <string name="place2_description">Traditional Latvian sauna with birch whisks and a plunge pool in the city center.</string>
+
+    <string name="place3_name">Wellton Spa and SPA</string>
+    <string name="place3_description">Luxury spa hotel with Finnish and Turkish steam baths right in the Old Town.</string>
+
+    <string name="place4_name">Vinarium Restaurant</string>
+    <string name="place4_description">Legendary Latvian cuisine restaurant in a historic building. Try the grey peas.</string>
+
+    <string name="place5_name">Lido Atpūtas centrs</string>
+    <string name="place5_description">Self-service restaurant chain with homemade Latvian food and beer.</string>
+
+    <string name="place6_name">Folkklubs Ala Pagrabs</string>
+    <string name="place6_description">Basement pub with live folk music, local snacks, and a wide beer selection.</string>
+
+    <string name="place7_name">Riga Dome Cathedral</string>
+    <string name="place7_description">The main medieval cathedral of the city with its famous 19th-century organ.</string>
+
+    <string name="place8_name">St. Peter Church</string>
+    <string name="place8_description">The oldest church in Riga with an observation deck at the top of the spire.</string>
+
+    <string name="place9_name">Riga Synagogue</string>
+    <string name="place9_description">An active Art Nouveau synagogue and an important center of the Jewish community.</string>
+
+    <string name="place10_name">Vērmane Park</string>
+    <string name="place10_description">The oldest public park in Riga with a fountain, rose garden, and playgrounds.</string>
+
+    <string name="place11_name">Mežaparks</string>
+    <string name="place11_description">A huge forest park on the city outskirts with ski trails and jogging routes.</string>
+
+    <string name="place12_name">Bastion Hill Garden</string>
+    <string name="place12_description">A scenic park along the city canal with ducks, little bridges, and flowers.</string>
+
+    <string name="categories">Categories</string>
+    <string name="about_app">About app</string>
+    <string name="settings">Settings</string>
+    <string name="menu">Menu</string>
+    <string name="places">Places</string>
+    <string name="about_place">About place</string>
+    <string name="about_app_info">A guide app for Riga, Latvia. Saunas and spas, restaurants, churches and temples, and parks.</string>
+</resources>
